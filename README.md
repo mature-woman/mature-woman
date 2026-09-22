@@ -23,6 +23,3 @@
 2023 → 2023&emsp;Сибирь&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&thinsp;&thinsp;&thinsp;<b>Красноярск</b>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;<small>Siberia, Krasnoyarsk</small></br>
 2023 → 2025&emsp;Сибирь&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&thinsp;&thinsp;&thinsp;<b>Дистрибутив Мечтатели</b>&nbsp;&thinsp;&thinsp;&thinsp;<small>Siberia, Dreamers distribution</small></br>
 2025 → 2026&emsp;Пермский край&emsp;&nbsp;<b>Пермь</b>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;<small>Permskiy kray, Perm</small></br>
-
-<b><sub>[Письмо для русских спецслужб](/federals/russian.md)</sub></b></br>
-<b><sub>[The letter for russian special forces](/federals/english.md)</sub></b>
