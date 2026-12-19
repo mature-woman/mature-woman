@@ -9,7 +9,7 @@
 
 <b>[SVOBODA](https://svoboda.works)</b>&ensp;<b>[MIRZAEV](https://mirzaev.sexy)</b>&ensp;<b>[KODORVAN](https://kodorvan.tech)</b></br>
 
-<a href="images/me_2025.jpg"><img src="images/me_2025_300.jpg" width="399px" height="300px" alt="Arsen Mirzaev Tatyano-Muradovich"/></a><a href="images/2025-12-26_11-23-02_sperma.jpg"><img src="images/2025-12-26_11-23-02_sperma_300.jpg" width="139px" height="300px" alt="Arsen Mirzaev Tatyano-Muradovich"/></a></br>
+<a href="images/me_2025.jpg"><img src="images/me_2025_300.jpg" width="399px" height="300px" alt="Arsen Mirzaev Tatyano-Muradovich"/></a><a href="images/2025-12-26_11-23-02_sperma.jpg"><img src="images/2025-12-26_11-23-02_sperma_300.jpg" width="139px" height="300px" alt="Arsen Mirzaev Tatyano-Muradovich"/></a><a href="images/photo_2026-12-19_14-37-57.jpg"><img src="images/photo_2026-12-19_14-37-57_589.jpg" width="589px" alt="Arsen Mirzaev Tatyano-Muradovich"/></a></br>
 <small>
 <b>1. </b> 2025 autumn&emsp;Siberia, Dreamers distribution</br>
 <b>2. </b> 2025.12.26&emsp;&emsp;Perm
